@@ -212,6 +212,7 @@ dd { margin: .2rem 0 0; }
     grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
   }
   .card-featured .art { height: 100%; }
-  .card-featured .invoice { padding-top: 3rem; }
-  .card-featured .invoice-page { transform: scale(1.5); transform-origin: top; }
+  .card-featured .roof span { width: 15rem; height: 6.7rem; }
+  .card-featured .roof span:nth-child(2) { transform: translateY(1.5rem) scale(.74); }
+  .card-featured .roof span:nth-child(3) { transform: translateY(3rem) scale(.48); }
 }

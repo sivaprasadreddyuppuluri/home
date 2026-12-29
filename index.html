@@ -31,19 +31,6 @@
       <h2 id="projects-title">Selected projects</h2>
       <div class="project-grid">
         <article class="card card-featured">
-          <div class="art invoice" aria-hidden="true"><span class="invoice-page"></span></div>
-          <div class="card-content">
-            <p class="status">Working prototype</p>
-            <h3>Invoice Check</h3>
-            <p>Checks supplier invoices against their contracts. For every line it shows what was billed, what was agreed and the exact contract clause; a person then approves or rejects. It also catches two things people easily miss: text hidden in a PDF to trick the AI, and e-invoices (ZUGFeRD) whose data differs from the printed page.</p>
-            <p>An n8n workflow connects Google Gemini, contract search (RAG) in a Qdrant vector database, and a Python service built with FastAPI. The AI only reads; ordinary code checks every value and does the maths. Measured on 13 sample invoices: 6 of 6 planted errors caught, and none of the 29 correct lines wrongly called overcharged. Runs locally.</p>
-            <ul class="project-links" aria-label="Invoice Check links">
-              <li><span><a href="./videos/invoice-check-demo.mp4">Watch the 89-second demo</a></span></li>
-              <li><span><a href="https://github.com/sivaprasadreddyuppuluri/invoice-check">Source code</a></span></li>
-            </ul>
-          </div>
-        </article>
-        <article class="card">
           <div class="art roof" aria-hidden="true"><span></span><span></span><span></span></div>
           <div class="card-content">
             <p class="status">Working prototype</p>
@@ -53,6 +40,19 @@
             <ul class="project-links" aria-label="RoofSense links">
               <li><span><a href="https://github.com/user-attachments/assets/09144897-25e6-4373-83bc-6d19f14e8507">Watch the 70-second demo</a></span></li>
               <li><span><a href="https://github.com/sivaprasadreddyuppuluri/roofsense">Source code</a></span></li>
+            </ul>
+          </div>
+        </article>
+        <article class="card">
+          <div class="art invoice" aria-hidden="true"><span class="invoice-page"></span></div>
+          <div class="card-content">
+            <p class="status">Working prototype</p>
+            <h3>Invoice Check</h3>
+            <p>Checks supplier invoices against their contracts. For every line it shows what was billed, what was agreed and the exact contract clause; a person then approves or rejects. It also catches two things people easily miss: text hidden in a PDF to trick the AI, and e-invoices (ZUGFeRD) whose data differs from the printed page.</p>
+            <p>An n8n workflow connects Google Gemini, contract search (RAG) in a Qdrant vector database, and a Python service built with FastAPI. The AI only reads; ordinary code checks every value and does the maths. Measured on 13 sample invoices: 6 of 6 planted errors caught, and none of the 29 correct lines wrongly called overcharged. Runs locally.</p>
+            <ul class="project-links" aria-label="Invoice Check links">
+              <li><span><a href="./videos/invoice-check-demo.mp4">Watch the 89-second demo</a></span></li>
+              <li><span><a href="https://github.com/sivaprasadreddyuppuluri/invoice-check">Source code</a></span></li>
             </ul>
           </div>
         </article>
